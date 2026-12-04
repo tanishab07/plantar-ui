@@ -6,7 +6,11 @@ Plantar is a plant-themed website UI created as part of my frontend development 
 
 A simple and refreshing plant website design featuring a navigation bar, introductory section, and plant cards.
 
-![Plantar UI Preview](./src/assets/plantar.png)
+![Plantar UI Preview](./src/assets/Screenshot.png)
+
+## 🌐 Live Demo
+
+[View Plantar UI](https://plantar-ui-brown.vercel.app/)
 
 ## Technologies Used
 
@@ -31,13 +35,13 @@ To run this project locally:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/tanishab07/plantar-ui.git
    ```
 
 2. Navigate to the project folder:
 
    ```bash
-   cd plantar-uidesign
+   cd plantar-ui
    ```
 
 3. Install dependencies:
