@@ -1,16 +1,62 @@
-# React + Vite
+# Plantar – Plant Website UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Plantar is a plant-themed website UI created as part of my frontend development learning journey. The project focuses on building a clean, modern, and visually appealing layout using React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A simple and refreshing plant website design featuring a navigation bar, introductory section, and plant cards.
 
-## React Compiler
+![Plantar UI Preview](./src/assets/plantar.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- Tailwind CSS
+- HTML
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What I Practised
+
+- Building UI components using React
+- Styling layouts with Tailwind CSS
+- Working with Flexbox
+- Creating reusable components
+- Passing data using props
+- Working with images and layouts
+
+## Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd plantar-uidesign
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Purpose
+
+This project was created for practice while learning React and Tailwind CSS. It is a static frontend UI design and does not currently include interactive website functionality.
+
+## Author
+
+Created by me as part of my frontend development learning journey.
+
